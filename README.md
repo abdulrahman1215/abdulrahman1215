@@ -14,11 +14,8 @@
 - REST APIs, JWT Authentication
 
 🎨 Frontend:
-- React.js, Next.js, Tailwind CSS, Redux
+- React.js, Tailwind CSS, Redux, HTML, CSS, Javascripts
 
-🧠 AI / ML:
-- TensorFlow, Keras, scikit-learn
-- OpenAI API, LangChain, RAG
 
 🗄️ Database:
 - PostgreSQL, MongoDB, MySQL, SQLite
