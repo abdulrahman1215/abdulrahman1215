@@ -1,6 +1,6 @@
 # Hi, I'm Abdul Rahman 👋
 
-🚀 Python Full Stack Developer | FastAPI | AI Enthusiast  
+🚀Software Engineer | Python Full Stack Developer   
 
 🎓 B.Tech CSE (2025) | Integral University, Lucknow  
 💡 Passionate about building scalable backend systems and AI-powered applications, MERN Stack
